@@ -17,3 +17,4 @@ I'm constantly learning, experimenting, and improving — one commit at a time.
 - 🚀 Always curious about new technology
 - 🧠 I learn best by experimenting
 - ☕ Probably debugging something right now
+<img width="798" height="564" alt="image" src="https://github.com/user-attachments/assets/7e86f212-2627-4a7e-925a-4c904439b086" />
